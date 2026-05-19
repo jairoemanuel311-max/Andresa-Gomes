@@ -1,0 +1,6 @@
+{
+  "name": "Florence Estética Facial",
+  "description": "Landing page premium para a clínica de estética facial de Andresa Gomes em Franca-SP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

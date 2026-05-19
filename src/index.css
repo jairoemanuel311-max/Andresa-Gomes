@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #9A7B3F;
+  --color-gold-light: #B8955A;
+  --color-gold-line: #C9A96E;
+  --color-pearl: #F7F4EF;
+  --color-white: #FDFCFA;
+  --color-graphite: #3C3A36;
+  --color-gray-mid: #7A7670;
+  --color-gray-light: #E8E4DC;
+
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Jost", system-ui, sans-serif;
+
+  --shadow-soft: 0 10px 30px -10px rgba(154, 123, 63, 0.15);
+  --animate-wa-pulse: waPulse 2.4s ease-in-out infinite;
+
+  @keyframes waPulse {
+    0%, 100% { box-shadow: 0 4px 20px rgba(37,211,102,.35); }
+    50%       { box-shadow: 0 4px 36px rgba(37,211,102,.65); }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans bg-pearl text-graphite antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-block font-sans text-[0.8rem] font-medium tracking-[0.18em] uppercase text-white bg-gold px-[2.4rem] py-[0.9rem] border border-gold cursor-pointer transition-all duration-300 hover:bg-transparent hover:text-gold;
+  }
+  .btn-outline {
+    @apply inline-block font-sans text-[0.75rem] font-medium tracking-[0.16em] uppercase text-gold border-b border-gold-line pb-[2px] transition-all duration-300 hover:text-gold-light hover:border-gold-light;
+  }
+}
